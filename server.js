@@ -139,8 +139,7 @@ function requireAdmin(req, res, next) {
 // ---------- Public routes ----------
 
 app.get('/', (req, res) => {
-  const settings = loadSettings();
-  res.render('index', { studio: STUDIO, aiChatEnabled: settings.aiEnabled && !!settings.apiKey });
+  res.render('index');
 });
 
 app.post('/api/contact', contactLimiter, async (req, res) => {

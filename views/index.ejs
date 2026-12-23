@@ -1,170 +1,265 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-<%- include('partials/head') %>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tour săn hoa Tớ Dày Mù Cang Chải – LeHiep Studio</title>
+<meta name="description" content="Tour chụp ảnh và quay video flycam DJI Mavic 4 Pro săn hoa Tớ Dày Mù Cang Chải, 2 ngày 1 đêm, khởi hành từ Hà Nội. LeHiep Studio.">
+<meta property="og:title" content="Tour săn hoa Tớ Dày Mù Cang Chải – LeHiep Studio">
+<meta property="og:description" content="Tour chụp ảnh và quay video flycam DJI Mavic 4 Pro săn hoa Tớ Dày Mù Cang Chải, 2 ngày 1 đêm, khởi hành từ Hà Nội.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/images/tour/thumb.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffbfa,#12201c);--ink:light-dark(#1d2a26,#f1f5f3);--mute:light-dark(#4d5c57,#b6c6bf);--rose:light-dark(#b23a62,#f29bb7);--blush:light-dark(#fcecf1,#1e312b);--forest:#173029;--gold:light-dark(#9a6a17,#f0c770);--sun:#f0c770;--line:light-dark(#ead9df,#2c433c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 'Be Vietnam Pro',system-ui,sans-serif;overflow-x:clip;padding-bottom:80px}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;margin:0;line-height:1.12}
+h2{font-size:clamp(34px,6.5vw,50px);font-weight:700;color:var(--rose);margin-bottom:20px}
+h2 i{font-weight:500;color:var(--gold)}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
-<body id="top">
+<body>
 
-<%- include('partials/nav') %>
+<style>
+.hero{background:var(--forest);color:#fff}
+.hero img{width:100%;height:auto}
+.hero .txt{padding:30px 22px 40px}
+.brand{font-weight:800;font-size:17px;letter-spacing:.2px;margin-bottom:16px;color:#fff}
+.brand span{color:#f6b6c9}
+.hero h1{font-size:clamp(48px,11vw,86px);font-weight:700}
+.hero h1 .g{display:block;font-style:italic;font-weight:600;background:linear-gradient(90deg,#f6b6c9 0%,#f3c6a0 55%,#f0c770 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:6px}
+.hero p{font-size:20px;color:#dce8e2;margin:16px 0 22px;max-width:30ch}
+.hero p b{color:var(--sun)}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tags span{border-radius:40px;padding:9px 18px;font-weight:700;font-size:17px}
+.tags span:first-child{background:#b23a62}
+.tags span+span{border:1.5px solid rgba(255,255,255,.4)}
+@media(min-width:900px){.hero{display:grid;grid-template-columns:1fr 1.15fr;align-items:center}.hero img{order:2}.hero .txt{padding:48px 44px}}
+</style>
+<header class="hero">
+  <img src="/images/tour/img/14.jpg" width="1280" height="854" alt="Cô gái váy trắng đứng trên cầu gỗ giữa rừng hoa Tớ Dày, nắng sớm xuyên qua tán hoa">
+  <div class="txt">
+    <div class="brand">LeHiep <span>Studio</span></div>
+    <h1>Săn hoa Tớ Dày <span class="g">Mù Cang Chải</span></h1>
+    <p>Tour chụp ảnh và quay video flycam <b>DJI Mavic 4 Pro</b>, khởi hành từ Hà Nội.</p>
+    <div class="tags"><span>2 ngày 1 đêm</span><span>Đón tại 483 Âu Cơ</span></div>
+  </div>
+</header>
 
-<main>
-  <!-- HERO -->
-  <section class="hero">
-    <img class="hero-bg" src="/images/hero.jpg" alt="" loading="eager" width="1365" height="2048">
-    <div class="hero-scrim"></div>
-    <div class="container hero-content">
-      <p class="eyebrow reveal">Studio nhiếp ảnh nghệ thuật · Hà Nội</p>
-      <h1 class="hero-title reveal">LE HIEP STUDIO</h1>
-      <p class="hero-sub reveal">Nghệ thuật kể chuyện bằng ánh sáng, sắc màu và những khung hình mang đậm dấu ấn văn hoá Việt.</p>
-      <div class="hero-actions reveal">
-        <a href="#contact" class="btn btn-primary">Đặt lịch chụp</a>
-        <a href="<%= studio.zaloUrl %>" target="_blank" rel="noopener" class="btn btn-outline">Nhắn Zalo ngay</a>
-      </div>
+<style>
+.jump{position:sticky;top:0;z-index:4;background:var(--bg);border-bottom:1px solid var(--line)}
+.jump .scroll{display:flex;gap:4px;max-width:1120px;margin:0 auto;padding:8px 12px;overflow-x:auto;scrollbar-width:none}
+.jump a{flex:none;text-decoration:none;font-size:16px;font-weight:700;padding:10px 15px;border-radius:30px}
+.jump a:first-child{background:var(--rose);color:#fff}
+</style>
+<nav class="jump" aria-label="Mục lục"><div class="scroll">
+  <a href="#flycam">Flycam Mavic 4 Pro</a><a href="#gia">Giá trọn gói</a><a href="#anh">Album ảnh</a><a href="#lich">Lịch trình</a><a href="#diem">Điểm chụp</a><a href="#lienhe">Liên hệ</a>
+</div></nav>
+
+<style>
+#flycam{background:var(--forest);color:#fff}
+#flycam h2{color:#fff;font-size:clamp(26px,5vw,36px)}
+#flycam h2 i{color:var(--sun)}
+.fly{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.fly{grid-template-columns:.9fr 1.1fr}}
+.fly img{width:100%;height:auto;border-radius:18px}
+.fly p.lead{font-size:20px;color:#dce8e2;margin:0 0 22px}
+.feat{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:12px}
+.feat li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;font-size:18px}
+.feat svg{width:44px;height:44px;padding:10px;border-radius:50%;background:rgba(240,199,112,.16);color:var(--sun)}
+.feat b{color:#fff}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px}
+.vids a{display:flex;align-items:center;gap:10px;padding:14px 16px;min-height:54px;border-radius:14px;background:#b23a62;color:#fff;text-decoration:none;font-weight:700;font-size:16px}
+.vids svg{flex:none;width:26px;height:26px}
+.vmore{display:inline-block;margin-top:14px;color:var(--sun);font-weight:700;font-size:17px}
+</style>
+<section id="flycam"><div class="wrap">
+  <h2>Điểm nhấn của tour: <i>flycam Mavic 4 Pro</i></h2>
+  <div class="fly">
+    <img src="/images/tour/img/2.jpg" width="1046" height="1280" loading="lazy" alt="Ảnh flycam đồi hoa Tớ Dày La Pán Tẩn nhìn từ trên cao">
+    <div>
+      <p class="lead">Bên cạnh ảnh chụp mặt đất, LeHiep Studio quay video flycam bằng DJI Mavic 4 Pro, ghi lại cả đồi hoa, con đường và bạn giữa mùa hoa từ trên cao.</p>
+      <ul class="feat">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="13" height="10" rx="2"/><path d="M16 11l5-3v8l-5-3"/></svg><span><b>Chụp ảnh và quay video flycam</b> tại các điểm hoa đẹp nhất</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 15l4-4 4 4 3-3 5 5"/></svg><span>Mỗi khách chọn <b>10 ảnh chỉnh sửa</b> hoặc <b>01 video edit hoàn chỉnh</b></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.8.4 5 2.8 5 5.8"/></svg><span><b>01 thợ phục vụ tối đa 04 khách</b>, chăm chút từng người</span></li>
+      </ul>
+      <div class="vids" id="vids"></div>
+      <a class="vmore" href="https://drive.google.com/drive/folders/1hCRf2b_Z1L4IZIP7vBhzwKho47jAiouR" target="_blank" rel="noopener">Xem toàn bộ album ảnh và video trên Google Drive</a>
     </div>
-    <a href="#about" class="scroll-cue" aria-label="Cuộn xuống">
-      <span></span>
-    </a>
-  </section>
+  </div>
+</div></section>
 
-  <!-- TRUST BAR -->
-  <section class="trust-bar">
-    <div class="container trust-inner">
-      <div class="trust-item reveal">
-        <strong><%= studio.followers %></strong>
-        <span>người theo dõi trên Facebook</span>
-      </div>
-      <div class="trust-item reveal">
-        <strong><%= studio.location %></strong>
-        <span>và các vùng lân cận</span>
-      </div>
-      <div class="trust-item reveal">
-        <strong><%= studio.phone %></strong>
-        <span>hotline / Zalo đặt lịch</span>
-      </div>
+<style>
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.plan{border-radius:20px;padding:26px 24px;background:var(--blush);border:2px solid transparent}
+.plan h3{font-size:26px;color:var(--ink)}
+.plan .p{font-size:clamp(40px,9vw,52px);font-weight:800;color:var(--rose);line-height:1.1;margin:8px 0 2px;letter-spacing:-1px}
+.plan .u{font-size:17px;color:var(--mute)}
+.plan.best{background:var(--forest);color:#fff;border-color:var(--sun);position:relative}
+.plan.best h3{color:#fff}.plan.best .p{color:var(--sun)}.plan.best .u{color:#dce8e2}
+.plan.best .flag{position:absolute;top:-15px;left:22px;background:var(--sun);color:#173029;font-weight:800;font-size:15px;padding:5px 14px;border-radius:30px}
+.inc{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}
+.inc li{display:flex;gap:10px;align-items:flex-start;font-size:17px}
+.inc li::before{content:'';flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;background:var(--rose) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
+.plan.best .inc li::before{background-color:#c9973f}
+.inc li.no{color:var(--mute)}
+.inc li.no::before{background:transparent;border:2px solid var(--line)}
+.callout{margin-top:22px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;background:light-dark(#fff6e3,#2a2615);border:2px solid var(--sun);border-radius:18px;padding:20px 22px}
+.callout svg{width:34px;height:34px;color:var(--gold)}
+.callout b{display:block;font-size:16px;color:var(--ink)}
+.callout span{color:var(--mute);font-size:15px}
+.notinc{margin-top:24px}
+.notinc h3{font-family:'Be Vietnam Pro',sans-serif;font-size:19px;margin-bottom:8px}
+.notinc ul{margin:0;padding-left:22px;color:var(--mute)}
+.notinc li{margin:4px 0}
+</style>
+<section id="gia"><div class="wrap">
+  <h2>Bảng giá <i>trọn gói</i></h2>
+  <div class="plans">
+    <div class="plan">
+      <h3>Gói đồng hành</h3>
+      <div class="p">2.500.000đ</div><div class="u">/1 người, không quay chụp</div>
+      <ul class="inc">
+        <li>Xe khứ hồi Hà Nội – Mù Cang Chải</li>
+        <li>02 bữa sáng và 03 bữa chính</li>
+        <li>Phòng nghỉ 1 đêm</li>
+        <li>Nước uống suốt hành trình</li>
+        <li class="no">Không có thợ chụp ảnh, quay flycam</li>
+      </ul>
     </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="about" id="about">
-    <div class="container about-grid">
-      <div class="about-media reveal">
-        <img src="/images/about.jpg" alt="Le Hiep Studio - chụp ảnh nghệ thuật bên Hồ Gươm, Hà Nội" loading="lazy" width="2048" height="1365">
-      </div>
-      <div class="about-copy reveal">
-        <p class="eyebrow">Giới thiệu</p>
-        <h2>Nhiếp ảnh không chỉ<br>để ghi lại, mà để kể chuyện</h2>
-        <p>Le Hiep Studio là người sáng tạo nội dung số tại Hà Nội, được hơn <strong><%= studio.followers %></strong> người theo dõi tin tưởng. Chúng tôi theo đuổi nhiếp ảnh ý tưởng — nơi trang phục, bối cảnh, ánh sáng và hậu kỳ cùng hoà quyện để tạo nên một tác phẩm, không đơn thuần là một bức ảnh.</p>
-        <p>Từ những mái chùa cổ kính, sắc hoa bốn mùa đến hồn cốt văn hoá Việt trong từng thước vải áo dài — mỗi khung hình là một câu chuyện riêng, được kể theo cách riêng của bạn.</p>
-        <a href="<%= studio.facebookUrl %>" target="_blank" rel="noopener" class="link-underline">Xem thêm trên Facebook →</a>
-      </div>
+    <div class="plan best">
+      <span class="flag">Có flycam Mavic 4 Pro</span>
+      <h3>Gói quay chụp</h3>
+      <div class="p">3.900.000đ</div><div class="u">/1 người, trọn gói</div>
+      <ul class="inc">
+        <li>Xe khứ hồi Hà Nội – Mù Cang Chải</li>
+        <li>02 bữa sáng và 03 bữa chính</li>
+        <li>Phòng nghỉ 1 đêm</li>
+        <li>Nước uống suốt hành trình</li>
+        <li><b>Chụp ảnh và quay video flycam Mavic 4 Pro</b></li>
+        <li>10 ảnh chỉnh sửa hoặc 01 video edit hoàn chỉnh</li>
+      </ul>
     </div>
-  </section>
+  </div>
+  <div class="notinc">
+    <h3>Chi phí khách tự trả</h3>
+    <ul><li>Vé vào cửa các điểm tham quan.</li><li>Xe ôm lên các điểm chụp.</li><li>Chi phí cá nhân ngoài chương trình.</li></ul>
+    <p style="color:var(--mute);font-size:16px;margin:10px 0 0">Phòng nghỉ: phòng 1 giường đôi cho 2 người, hoặc phòng 2 giường đôi cho 4 người.</p>
+  </div>
+</div></section>
 
-  <!-- STYLE PILLARS -->
-  <section class="services" id="services">
-    <div class="container">
-      <p class="eyebrow reveal center">Dấu ấn phong cách</p>
-      <h2 class="section-title reveal center">Điều làm nên một bức ảnh Le Hiep</h2>
+<style>
+#anh{background:var(--blush)}
+.chap{margin-top:40px}
+.chap:first-of-type{margin-top:0}
+.chap h3{font-size:clamp(26px,5vw,34px);font-style:italic;font-weight:500;color:var(--gold);margin-bottom:14px}
+.jg{display:flex;flex-wrap:wrap;gap:8px}
 
-      <div class="services-grid">
-        <% studio.pillars.forEach(function(s, i){ %>
-        <div class="service-card reveal" style="--i: <%= i %>">
-          <span class="service-index">0<%= i + 1 %></span>
-          <h3><%= s.name %></h3>
-          <p><%= s.desc %></p>
-        </div>
-        <% }); %>
-      </div>
-    </div>
-  </section>
+.jg button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:10px;overflow:hidden;flex-basis:calc(var(--r)*118px);flex-grow:calc(var(--r)*100);aspect-ratio:var(--r)}
+.jg img{width:100%;height:100%}
+@media(min-width:900px){.jg button{flex-basis:calc(var(--r)*260px)}}
+.lb{position:fixed;inset:0;z-index:20;background:rgba(8,16,13,.96);display:none;align-items:center;justify-content:center}
+.lb.on{display:flex}
+.lb img{max-width:96vw;max-height:82vh;width:auto;height:auto;border-radius:6px}
+.lb button{position:absolute;width:54px;height:54px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:28px;cursor:pointer}
+.lb .x{top:14px;right:14px}.lb .p{left:10px;top:50%}.lb .n{right:10px;top:50%}
+.lb .c{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#dce8e2;font-size:16px}
+</style>
+<section id="anh"><div class="wrap">
+  <h2>Album <i>mùa hoa</i></h2>
+  <p style="margin:-8px 0 30px;color:var(--mute)">Chạm vào ảnh để xem to toàn màn hình.</p>
+  <div id="chaps"></div>
+</div></section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh">
+  <img id="lbimg" alt="">
+  <button class="x" id="lbx" aria-label="Đóng">×</button><button class="p" id="lbp" aria-label="Ảnh trước">‹</button><button class="n" id="lbn" aria-label="Ảnh sau">›</button>
+  <div class="c" id="lbc"></div>
+</div>
 
-  <!-- PORTFOLIO -->
-  <section class="portfolio" id="portfolio">
-    <div class="container">
-      <p class="eyebrow reveal center">Portfolio</p>
-      <h2 class="section-title reveal center">Một vài khoảnh khắc</h2>
-      <p class="section-sub reveal center">Trích từ những bộ ảnh nghệ thuật thực tế của studio.</p>
+<style>
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:20px}
+.day{border:1.5px solid var(--line);border-radius:18px;overflow:hidden}
+.day header{background:var(--forest);color:#fff;padding:16px 22px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.day header span{font-family:'Playfair Display',serif;font-style:italic;font-size:30px;color:#f6b6c9;line-height:1}
+.day header b{font-size:18px}
+.step{display:grid;grid-template-columns:76px 1fr;gap:10px;padding:13px 22px;border-top:1px solid var(--line)}
+.step:first-of-type{border-top:0}
+.step time{font-weight:800;color:var(--rose)}
+.step.hl{background:var(--blush)}
+.flex{margin-top:22px;border-left:4px solid var(--sun);padding:4px 0 4px 18px;color:var(--mute)}
+</style>
+<section id="lich"><div class="wrap">
+  <h2>Lịch trình <i>2 ngày 1 đêm</i></h2>
+  <div class="days" id="days"></div>
+  <p class="flex">Lịch trình linh hoạt. Thứ tự và địa điểm quay chụp có thể điều chỉnh theo tình hình hoa nở thực tế.</p>
+</div></section>
 
-      <div class="portfolio-grid">
-        <% studio.portfolio.forEach(function(p, i){ %>
-        <figure class="portfolio-item reveal" style="--i: <%= i %>">
-          <img src="/images/portfolio/<%= p.file %>" alt="<%= p.caption %> - Le Hiep Studio" loading="lazy" width="700" height="900">
-          <figcaption><%= p.caption %></figcaption>
-        </figure>
-        <% }); %>
-      </div>
-    </div>
-  </section>
+<style>
+#diem{background:var(--forest);color:#fff}
+#diem h2{color:#fff}#diem h2 i{color:var(--sun)}
+#diem p{color:#dce8e2;max-width:60ch;margin:0 0 28px}
+.spots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.spot{border-radius:16px;padding:20px 22px;background:rgba(255,255,255,.07);border:1.5px solid rgba(240,199,112,.35)}
+.spot b{display:block;font-family:'Playfair Display',serif;font-size:24px;font-weight:600;color:#fff}
+.spot small{color:#c4d5ce;font-size:16px}
+</style>
+<section id="diem"><div class="wrap">
+  <h2>Hoa nở ở đâu, <i>đoàn đến đó</i></h2>
+  <p>Ê-kíp LeHiep Studio có thợ cắm chốt trực tiếp tại Mù Cang Chải, cập nhật tình hình hoa hằng ngày để chọn những địa điểm đang nở đẹp nhất. Nhờ đó lịch trình linh hoạt theo thực tế, giúp bạn có những bộ ảnh đẹp nhất mùa hoa.</p>
+  <div class="spots">
+    <div class="spot"><b>Bản Mí Háng</b></div>
+    <div class="spot"><b>Bản Trống Tông</b></div>
+    <div class="spot"><b>Đồi Móng Ngựa</b></div>
+    <div class="spot"><b>La Pán Tẩn</b><small>và các vườn Tớ Dày cổ thụ</small></div>
+  </div>
+</div></section>
 
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-    <div class="container contact-grid">
-      <div class="contact-info reveal">
-        <p class="eyebrow">Liên hệ</p>
-        <h2>Đặt lịch chụp<br>ngay hôm nay</h2>
-        <p>Để lại số Zalo, Le Hiep Studio sẽ liên hệ tư vấn và sắp xếp lịch chụp phù hợp nhất cho bạn.</p>
+<style>
+#lienhe{background:var(--rose);color:#fff}
+#lienhe h2{color:#fff;max-width:22ch}
+#lienhe h2 i{color:#fde7a8}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.card{display:block;background:#fff;color:#1d2a26;text-decoration:none;border-radius:16px;padding:20px 22px}
+.card small{display:block;font-size:15px;color:#4d5c57;font-weight:600}
+.card strong{display:block;font-size:28px;color:#b23a62;font-weight:800;margin:4px 0}
+.card.fb strong{font-size:18px}
+.card span{font-size:15px;color:#4d5c57}
+.addr{margin-top:22px;font-weight:700}
+footer{background:var(--forest);color:#dce8e2;text-align:center;font-size:15px;padding:22px 20px}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px;background:var(--forest);z-index:5}
+.bar a{flex:1;text-align:center;text-decoration:none;font-weight:800;border-radius:14px;padding:14px 8px;font-size:17px}
+.bar a:first-child{background:var(--sun);color:#173029}
+.bar a+a{background:rgba(255,255,255,.14);color:#fff}
+@media(min-width:900px){.bar{left:auto;right:20px;bottom:20px;border-radius:18px;width:440px}body{padding-bottom:0}}
+</style>
+<section id="lienhe"><div class="wrap">
+  <h2>LeHiep Studio <i>đồng hành cùng bạn</i> săn mùa hoa đẹp nhất</h2>
+  <div class="cards">
+    <a class="card" href="https://zalo.me/0962805229"><small>Zalo / Điện thoại</small><strong>0962 805 229</strong><span>Bấm để nhắn Zalo</span></a>
+    <a class="card" href="https://zalo.me/0987595212"><small>Zalo / Điện thoại</small><strong>0987 595 212</strong><span>Bấm để nhắn Zalo</span></a>
+    <a class="card fb" href="https://www.facebook.com/HaNoi.LeHiepPhotoGraphy/"><small>Facebook</small><strong>facebook.com/<wbr>HaNoi.<wbr>LeHiepPhotoGraphy</strong><span>Bấm để mở Fanpage</span></a>
+  </div>
+  <p class="addr">Điểm đón và trả khách: 483 Âu Cơ, Hà Nội</p>
+</div></section>
+<footer>LeHiep Studio</footer>
 
-        <ul class="contact-list">
-          <li>
-            <span>Hotline / Zalo</span>
-            <a href="tel:<%= studio.phone %>"><%= studio.phone %></a>
-          </li>
-          <li>
-            <span>Khu vực</span>
-            <a>Hà Nội &amp; lân cận</a>
-          </li>
-          <li>
-            <span>Facebook</span>
-            <a href="<%= studio.facebookUrl %>" target="_blank" rel="noopener">Le Hiep Studio</a>
-          </li>
-        </ul>
+<nav class="bar" aria-label="Liên hệ nhanh">
+  <a href="https://zalo.me/0962805229">Nhắn Zalo đặt tour</a>
+  <a href="https://www.facebook.com/HaNoi.LeHiepPhotoGraphy/">Fanpage</a>
+</nav>
 
-        <a href="<%= studio.zaloUrl %>" target="_blank" rel="noopener" class="btn btn-primary btn-zalo">
-          Nhắn Zalo trực tiếp
-        </a>
-      </div>
-
-      <form class="contact-form reveal" id="contact-form" novalidate>
-        <div class="field">
-          <label for="name">Họ và tên <span aria-hidden="true">*</span></label>
-          <input type="text" id="name" name="name" autocomplete="name" required minlength="2">
-        </div>
-
-        <div class="field">
-          <label for="phone">Số điện thoại / Zalo <span aria-hidden="true">*</span></label>
-          <input type="tel" id="phone" name="phone" autocomplete="tel" required placeholder="09xxxxxxxx">
-        </div>
-
-        <div class="field">
-          <label for="service">Bạn muốn chụp theo phong cách nào?</label>
-          <select id="service" name="service">
-            <% studio.inquiryOptions.forEach(function(o){ %>
-            <option value="<%= o %>"><%= o %></option>
-            <% }); %>
-          </select>
-        </div>
-
-        <div class="field">
-          <label for="message">Lời nhắn (không bắt buộc)</label>
-          <textarea id="message" name="message" rows="3" maxlength="1000"></textarea>
-        </div>
-
-        <!-- honeypot chống bot, an voi nguoi dung that -->
-        <div class="field field-hidden" aria-hidden="true">
-          <label for="website">Website</label>
-          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
-        </div>
-
-        <button type="submit" class="btn btn-primary btn-block" id="submit-btn">Gửi thông tin</button>
-        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-      </form>
-    </div>
-  </section>
-</main>
-
-<%- include('partials/footer') %>
-
-<script src="/js/main.js?v=<%= assetVersion %>" defer></script>
-<script src="/js/chat-widget.js?v=<%= assetVersion %>" defer></script>
+<script src="/js/tour.js?v=<%= assetVersion %>" defer></script>
 </body>
 </html>
